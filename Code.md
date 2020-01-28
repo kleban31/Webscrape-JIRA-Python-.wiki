@@ -11,5 +11,4 @@ Below is a description of the different files found in the "Code" section.
   * **SqliteToJSON.py**:  Converts the entire SQLite data file into a large JSON file.  Use in case your reporting systems don't use SQLite.
 * **ChromeDriver.exe**:  Program used to open up JIRA site.  I chose to use a browser driver because <br>
    * I needed to capture the HTML created by a dynamically formed webpage
-   * It assists with the JIRA login process<
-
+   * It assists with the JIRA login process
